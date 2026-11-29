@@ -11,6 +11,8 @@ import org.springframework.web.multipart.MultipartFile;
 
 import java.io.File;
 import java.io.IOException;
+import java.util.List;
+
 import org.springframework.core.io.FileSystemResource;
 import org.springframework.core.io.Resource;
 import org.springframework.http.MediaType;
@@ -64,4 +66,17 @@ public class CvoFileController {
                 .contentLength(resource.contentLength())
                 .body(resource);
     }
+
+    @GetMapping("/files")
+    public List<CvoFileDTO> getAllFiles(
+            ) {
+        logger.info("getAllFiles() called");
+
+        List<CvoFileDTO> files = fileService.getAllFiles();
+
+        logger.info("getAllFiles() is returning {} records", files.size());
+
+        return files;
+    }
+
 }

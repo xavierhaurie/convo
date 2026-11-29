@@ -14,7 +14,9 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
+import java.util.List;
 import java.util.UUID;
+import java.util.stream.Collectors;
 
 @Service
 @Profile("gcp")
@@ -75,6 +77,14 @@ public class GcsCvoFileService implements CvoFileService {
             throw new IOException("CvoFile not found: " + uuid);
         }
         return filePath.toFile();
+    }
+
+    @Override
+    public List<CvoFileDTO> getAllFiles() {
+        List<CvoFile> files = cvoFileRepository.findAll();
+        return files.stream()
+                .map(CvoFileDTO::from)
+                .collect(Collectors.toList());
     }
 
 }

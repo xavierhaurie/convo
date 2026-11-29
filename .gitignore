@@ -25,3 +25,7 @@ replay_pid*
 
 .idea
 /target/
+/cvo-converse/secrets.properties
+/cvo-file/secrets.properties
+/cvo-llm/secrets.properties
+/cvo-person/secrets.properties
