@@ -23,9 +23,16 @@
 hs_err_pid*
 replay_pid*
 
-.idea
 /target/
+
+# secrets.properties files
 /cvo-converse/secrets.properties
 /cvo-file/secrets.properties
 /cvo-llm/secrets.properties
 /cvo-person/secrets.properties
+
+# IDE files
+*.iml
+.idea
+
+
