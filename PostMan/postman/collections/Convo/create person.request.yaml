@@ -12,7 +12,7 @@ body:
       disabled: false
     - type: text
       key: name
-      value: Churchhill
+      value: Churchill
       description: ""
       disabled: false
     - type: text
