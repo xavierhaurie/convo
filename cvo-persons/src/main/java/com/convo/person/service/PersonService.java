@@ -98,8 +98,8 @@ public class PersonService {
         parts.add("description", personDTO.description());
         parts.add("file", file.getResource());
 
-        FileUploadResponse response = fileClient.post()
-                .uri("/api/v1/files/create")
+        FileUploadResponse response = fileClient.put()
+                .uri("/api/v1/files")
                 .contentType(MediaType.MULTIPART_FORM_DATA)
                 .body(parts)
                 .retrieve()

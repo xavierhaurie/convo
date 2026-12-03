@@ -1,6 +1,6 @@
 $kind: http-request
-url: http://localhost:8080/api/v1/utterances/create
-method: POST
+url: http://localhost:8080/api/v1/utterances
+method: PUT
 body:
   type: formdata
   content:

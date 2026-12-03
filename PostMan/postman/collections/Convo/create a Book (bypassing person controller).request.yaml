@@ -1,18 +1,18 @@
 $kind: http-request
-url: http://localhost:8081/api/v1/file/create
-method: POST
+url: http://localhost:8081/api/v1/files
+method: PUT
 body:
   type: formdata
   content:
     - type: file
       key: file
       src:
-        - /D:/projects/convo/personas/DamienHirst/AI_Hirst_persona.md
+        - /D:/projects/convo/personas/JeffKoons/AI_Koons_persona.md
       description: ""
       disabled: false
     - type: text
       key: name
-      value: dAMIEN hIRST 2
+      value: Jeff Koons
       description: ""
       disabled: false
     - type: text

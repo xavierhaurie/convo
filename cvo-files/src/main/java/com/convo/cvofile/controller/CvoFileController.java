@@ -29,7 +29,7 @@ public class CvoFileController {
 
     private Logger logger = LoggerFactory.getLogger(CvoFileController.class);
 
-    @PostMapping(value = "/files/create", consumes = "multipart/form-data")
+    @PutMapping(value = "/files", consumes = "multipart/form-data")
     public ResponseEntity<CvoFileDTO> createCvoFile(
             @ModelAttribute CvoFileDTO cvoFileDTO,
             @RequestParam("file") MultipartFile file) {

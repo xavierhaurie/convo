@@ -33,7 +33,7 @@ public class ConversationController {
         return conversationService.getAllUtterances();
     }
 
-    @PostMapping(value = "/utterances/create", consumes = "multipart/form-data")
+    @PutMapping(value = "/utterances", consumes = "multipart/form-data")
     public ResponseEntity<UtteranceDTO> createUtterance(@ModelAttribute UtteranceDTO utteranceDTO) {
         var response = ResponseEntity.status(HttpStatus.CREATED).body(conversationService.createUtterance(utteranceDTO));
         return response;

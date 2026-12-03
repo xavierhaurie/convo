@@ -62,7 +62,7 @@ public class PersonController {
         return persons;
     }
 
-    @PostMapping(value = "/persons/create", consumes = "multipart/form-data")
+    @PutMapping(value = "/persons", consumes = "multipart/form-data")
     public ResponseEntity<PersonDTO> createPerson(
             @ModelAttribute PersonDTO personDTO,
             @RequestParam("file") MultipartFile file) {
