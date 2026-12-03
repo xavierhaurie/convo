@@ -1,4 +1,4 @@
 $kind: http-request
-url: http://localhost:8080/api/v1/file/{some_uuid}}
+url: http://localhost:8080/api/v1/files/d36010a5-3c1e-4edf-a2a1-06d8264a3e31
 method: GET
-order: 13000
+order: 15000

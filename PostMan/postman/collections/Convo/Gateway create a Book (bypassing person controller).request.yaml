@@ -1,5 +1,5 @@
 $kind: http-request
-url: http://localhost:8080/api/v1/file/create
+url: http://localhost:8080/api/v1/files/create
 method: POST
 body:
   type: formdata
@@ -20,4 +20,4 @@ body:
       value: Another big dude of the art world
       description: ""
       disabled: false
-order: 11000
+order: 13000

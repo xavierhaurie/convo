@@ -23,9 +23,9 @@
     <modules>
         <module>cvo-gateway</module>
 <!--        <module>cvo-user</module>-->
-        <module>cvo-person</module>
-        <module>cvo-converse</module>
-        <module>cvo-file</module>
+        <module>cvo-persons</module>
+        <module>cvo-conversations</module>
+        <module>cvo-files</module>
         <!--        <module>cvo-memory</module>-->
 <!--        <module>cvo-utter</module>-->
 <!--        <module>cvo-credit</module>-->
