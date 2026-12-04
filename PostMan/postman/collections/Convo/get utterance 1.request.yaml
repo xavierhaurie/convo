@@ -1,5 +1,5 @@
 $kind: http-request
 description: ""
-url: http://localhost:8083/api/v1/utterance/3
+url: http://localhost:8083/api/v1/utterances/1
 method: GET
 order: 9000

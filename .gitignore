@@ -35,4 +35,6 @@ replay_pid*
 *.iml
 .idea
 
+# secrets
+code-and-vulnerability-analysis.md
 
