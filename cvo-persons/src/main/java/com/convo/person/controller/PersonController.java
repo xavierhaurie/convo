@@ -73,7 +73,7 @@ public class PersonController {
         logger.info("Received upload: {} ({} bytes)",
                 file.getOriginalFilename(), file.getSize());
         try {
-            com.convo.person.dto.PersonDTO savedPerson = personService.createPerson(personDTO, file);
+            PersonDTO savedPerson = personService.createPerson(personDTO, file);
             return ResponseEntity.status(200).body(savedPerson);
         } catch (Exception e) {
             String errorMessage = "Could not reach CVO file service to save the file just uploaded: " + file.getOriginalFilename();
