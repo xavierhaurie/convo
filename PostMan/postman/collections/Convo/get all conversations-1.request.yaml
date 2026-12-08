@@ -1,5 +1,6 @@
 $kind: http-request
+name: get all conversations
 description: ""
 url: http://localhost:8083/api/v1/utterances
 method: GET
-order: 11951
+order: 12882

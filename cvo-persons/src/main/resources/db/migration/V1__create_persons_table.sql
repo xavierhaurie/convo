@@ -5,5 +5,7 @@ CREATE TABLE persons (
                         is_npc BOOLEAN NOT NULL DEFAULT TRUE,
                         name  VARCHAR(255),
                         description VARCHAR(1000),
-                        book_file_uuid VARCHAR(36)
+                        book_file_uuid VARCHAR(36),
+                        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+                        role TEXT
 );

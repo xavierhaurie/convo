@@ -26,7 +26,7 @@ import java.util.stream.Collectors;
 @Service
 public class PersonService {
 
-    private Logger logger = LoggerFactory.getLogger(PersonController.class);
+    private Logger logger = LoggerFactory.getLogger(PersonService.class);
 
     private final PersonsRepository personsRepository;
     private final RestClient fileClient;
@@ -35,7 +35,6 @@ public class PersonService {
                          @Value("${gateway.cvo.file.service.url}") String fileServiceUrl) {
         this.personsRepository = personsRepository;
         this.fileClient = RestClient.builder()
-//            .baseUrl("http://localhost:8081")
                 .baseUrl(fileServiceUrl)
                 .build();
     }

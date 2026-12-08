@@ -1,5 +1,6 @@
 package com.convo.conversation.controller;
 
+import com.convo.conversation.dto.ConversationDTO;
 import com.convo.conversation.dto.UtteranceDTO;
 import com.convo.conversation.service.ConversationService;
 import org.slf4j.Logger;
@@ -22,21 +23,21 @@ public class ConversationController {
         this.conversationService = conversationService;
     }
 
-    @GetMapping("/utterances/{utteranceId}")
-    public UtteranceDTO getReply(@PathVariable Long utteranceId) {
-        logger.info("getReply() called with utterance id {}", utteranceId);
-        return conversationService.getReply(utteranceId);
+    @GetMapping("/conversations/{conversationId}")
+    public ConversationDTO getReply(@PathVariable Long conversationId) {
+        logger.info("getReply() called with conversation id {}", conversationId);
+        return conversationService.getConversation(conversationId);
     }
 
-    @GetMapping("/utterances")
-    public List<UtteranceDTO> getAllUtterances() {
-        return conversationService.getAllUtterances();
+    @GetMapping("/conversations")
+    public List<ConversationDTO> getAllConversations() {
+        return conversationService.getAllConversations();
     }
 
-    @PutMapping(value = "/utterances", consumes = "multipart/form-data")
-    public ResponseEntity<UtteranceDTO> createUtterance(@ModelAttribute UtteranceDTO utteranceDTO) {
-        var response = ResponseEntity.status(HttpStatus.CREATED).body(conversationService.createUtterance(utteranceDTO));
+    @PutMapping(value = "/conversations", consumes = "multipart/form-data")
+    public ResponseEntity<ConversationDTO> createConversation(@ModelAttribute ConversationDTO conversationDTO) {
+        var response = ResponseEntity.status(HttpStatus.CREATED).body(conversationService.createConversation(conversationDTO));
+
         return response;
     }
-
 }

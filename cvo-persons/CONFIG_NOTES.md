@@ -9,5 +9,7 @@ GATEWAY_CVO_FILE_SERVICE_URL (e.g. http://localhost:8080/files)
 
 Don't forget to create the cvo_persons database schema
 
+Flyway will automatically create the conversations table in the cvo_persons database schema when the application starts up
+
 If Flyway's caching gets in the way, run this for each module:
 mvn -pl cvo-conversations -am clean compile

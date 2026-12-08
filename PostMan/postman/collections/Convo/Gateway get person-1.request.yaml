@@ -2,4 +2,4 @@ $kind: http-request
 name: Gateway get person
 url: http://localhost:8080/api/v1/persons/1
 method: GET
-order: 17000
+order: 18000

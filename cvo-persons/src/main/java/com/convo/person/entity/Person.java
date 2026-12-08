@@ -16,15 +16,23 @@ public class Person {
     String bookFileUuid;
     @Column(name = "is_npc")
     Boolean isNpc;
+    @Column(name = "role")
+    String role;
 
     public Person() {
     }
 
-    public Person(String name, String description, String bookFileUuid, Boolean isNpc) {
+    public Person(
+            String name,
+            String description,
+            String bookFileUuid,
+            Boolean isNpc,
+            String role) {
         this.name = name;
         this.description = description;
         this.bookFileUuid = bookFileUuid;
         this.isNpc = isNpc;
+        this.role = role;
     }
 
     public Long getId() {
@@ -65,5 +73,13 @@ public class Person {
 
     public void setIsNpc(Boolean isNpc) {
         this.isNpc = isNpc;
+    }
+
+    public String getRole() {
+        return role;
+    }
+
+    public void setRole(String role) {
+        this.role = role;
     }
 }

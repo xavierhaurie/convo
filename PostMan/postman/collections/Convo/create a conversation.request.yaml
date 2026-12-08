@@ -1,0 +1,32 @@
+$kind: http-request
+url: http://localhost:8083/api/v1/conversations
+method: PUT
+body:
+  type: formdata
+  content:
+    - type: text
+      key: replyToId
+      value: "0"
+      description: ""
+      disabled: false
+    - type: text
+      key: fromPersonId
+      value: "1"
+      description: ""
+      disabled: false
+    - type: text
+      key: toPersonId
+      value: "2"
+      description: ""
+      disabled: false
+    - type: text
+      key: modelPrompt
+      value: GPT
+      description: ""
+      disabled: false
+    - type: text
+      key: system_prompt
+      value: You are so and so
+      description: ""
+      disabled: false
+order: 8000
